@@ -83,3 +83,6 @@ php artisan test
 ```
 
 Tes alur POS menggunakan database testing yang dikonfigurasi untuk pengujian, terpisah dari database toko.
+=======
+# iqnet-pos
+00ccd1f69478e462fc739f01157516f0a676c412
